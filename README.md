@@ -38,9 +38,9 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
       <td>A pixel-art game for learning data structures and algorithms through quests and challenges.</td>
       <td>React, Phaser, TypeScript, Vite</td>
       <td>
-        <a href="https://github.com/pharswanmohit07-cell/DSA-QUEST"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/pharswanmohit07-cell/DSA-QUEST"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
         <br />
-        <a href="https://dsa-quest-delta.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://dsa-quest-delta.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
       </td>
     </tr>
     <tr>
@@ -48,7 +48,9 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
       <td>Academic tools for attendance, classroom scheduling, study planning, and faculty work.</td>
       <td>Python, Flask, SQLite, C, scikit-learn</td>
       <td>
-        <a href="https://github.com/pharswanmohit07-cell/smart-academic-companion"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/pharswanmohit07-cell/smart-academic-companion"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+        <br />
+        <a href="https://smart-academic-companion-dr7t.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="Live demo on Render" /></a>
       </td>
     </tr>
     <tr>
@@ -56,9 +58,9 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
       <td>A travel planner for destination discovery, day plans, travel questions, and text translation.</td>
       <td>React, Vite, Tailwind CSS, Gemini, Open-Meteo</td>
       <td>
-        <a href="https://github.com/pharswanmohit07-cell/atithiai"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/pharswanmohit07-cell/atithiai"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
         <br />
-        <a href="https://atithiai-omega.vercel.app/"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://atithiai-omega.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
       </td>
     </tr>
     <tr>
@@ -66,9 +68,9 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
       <td>A frontend prototype for exploring traders, strategies, and copy-trading opportunities.</td>
       <td>React, TypeScript, Vite, Tailwind CSS, Lightweight Charts</td>
       <td>
-        <a href="https://github.com/pharswanmohit07-cell/AlphaFeed"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/pharswanmohit07-cell/AlphaFeed"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
         <br />
-        <a href="https://alpha-feed.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://alpha-feed.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
       </td>
     </tr>
     <tr>
@@ -76,9 +78,9 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
       <td>An Indian Sign Language prototype for browser-based hand-gesture tracking.</td>
       <td>React, TypeScript, Vite, MediaPipe, ONNX Runtime Web</td>
       <td>
-        <a href="https://github.com/pharswanmohit07-cell/signsetu"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <a href="https://github.com/pharswanmohit07-cell/signsetu"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
         <br />
-        <a href="https://setu-snowy.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+        <a href="https://setu-snowy.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
       </td>
     </tr>
   </tbody>
