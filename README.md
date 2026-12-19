@@ -23,13 +23,66 @@ I study AI and Data Science at Graphic Era Deemed University. I build projects t
 
 ## Projects
 
-| Project | What it does | Tech | My part | Links |
-|---|---|---|---|---|
-| [DSA Quest](https://github.com/pharswanmohit07-cell/DSA-QUEST) | A pixel-art game for learning data structures and algorithms through quests and challenges. | React, Phaser, TypeScript, Vite | Built by me | [Repo](https://github.com/pharswanmohit07-cell/DSA-QUEST) · [Live Demo](https://dsa-quest-delta.vercel.app) |
-| [Smart Academic Companion](https://github.com/pharswanmohit07-cell/smart-academic-companion) | Academic tools for attendance, classroom scheduling, study planning, and faculty work. | Python, Flask, SQLite, C, scikit-learn | Built by me | [Repo](https://github.com/pharswanmohit07-cell/smart-academic-companion) |
-| [Atithi AI](https://github.com/pharswanmohit07-cell/atithiai) | A travel planner for destination discovery, day plans, travel questions, and text translation. | React, Vite, Tailwind CSS, Gemini, Open-Meteo | Built with my friend Virat Paudel | [Repo](https://github.com/pharswanmohit07-cell/atithiai) · [Live Demo](https://atithiai-omega.vercel.app/) |
-| [AlphaFeed](https://github.com/pharswanmohit07-cell/AlphaFeed) | A frontend prototype for exploring traders, strategies, and copy-trading opportunities. | React, TypeScript, Vite, Tailwind CSS, Lightweight Charts | Built by me | [Repo](https://github.com/pharswanmohit07-cell/AlphaFeed) · [Live Demo](https://alpha-feed.vercel.app) |
-| [SignSetu](https://github.com/pharswanmohit07-cell/signsetu) | An Indian Sign Language prototype for browser-based hand-gesture tracking. | React, TypeScript, Vite, MediaPipe, ONNX Runtime Web | Team project, I built the frontend | [Repo](https://github.com/pharswanmohit07-cell/signsetu) · [Live Demo](https://setu-snowy.vercel.app) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="16%">Project</th>
+      <th width="39%">What it does</th>
+      <th width="22%">Tech</th>
+      <th width="23%">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/pharswanmohit07-cell/DSA-QUEST">DSA Quest</a></td>
+      <td>A pixel-art game for learning data structures and algorithms through quests and challenges.</td>
+      <td>React, Phaser, TypeScript, Vite</td>
+      <td>
+        <a href="https://github.com/pharswanmohit07-cell/DSA-QUEST"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <br />
+        <a href="https://dsa-quest-delta.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/pharswanmohit07-cell/smart-academic-companion">Smart Academic Companion</a></td>
+      <td>Academic tools for attendance, classroom scheduling, study planning, and faculty work.</td>
+      <td>Python, Flask, SQLite, C, scikit-learn</td>
+      <td>
+        <a href="https://github.com/pharswanmohit07-cell/smart-academic-companion"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/pharswanmohit07-cell/atithiai">Atithi AI</a></td>
+      <td>A travel planner for destination discovery, day plans, travel questions, and text translation.</td>
+      <td>React, Vite, Tailwind CSS, Gemini, Open-Meteo</td>
+      <td>
+        <a href="https://github.com/pharswanmohit07-cell/atithiai"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <br />
+        <a href="https://atithiai-omega.vercel.app/"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/pharswanmohit07-cell/AlphaFeed">AlphaFeed</a></td>
+      <td>A frontend prototype for exploring traders, strategies, and copy-trading opportunities.</td>
+      <td>React, TypeScript, Vite, Tailwind CSS, Lightweight Charts</td>
+      <td>
+        <a href="https://github.com/pharswanmohit07-cell/AlphaFeed"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <br />
+        <a href="https://alpha-feed.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/pharswanmohit07-cell/signsetu">SignSetu</a></td>
+      <td>An Indian Sign Language prototype for browser-based hand-gesture tracking.</td>
+      <td>React, TypeScript, Vite, MediaPipe, ONNX Runtime Web</td>
+      <td>
+        <a href="https://github.com/pharswanmohit07-cell/signsetu"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+        <br />
+        <a href="https://setu-snowy.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## More work
 
